@@ -11,9 +11,15 @@ Bütün video, kapak ve gönderilerde bu kurallar uygulanır.
 
 ## Kapak fotoğrafı
 - Sadece konu başlığı yazılır. İsim, unvan, alt başlık ya da etiket yazılmaz ("UROLOGİYA · ANDROLOGİYA" gibi).
-- Başlıkta iki punto kullanılır: ana kısım büyük, soru kısmı küçük.
-  Örnek: **"Penis əyriliyi"** büyük, *"nədir?"* küçük.
-- Renkler: ana kısım beyaz, küçük kısım altın (#E8C36A).
+- Başlık iki parçalıdır (ana kısım + soru kısmı) ve iki parça **farklı punto** ile yazılır.
+- **Her kapakta çeşitlilik zorunlu:** Hangi parçanın büyük, hangisinin küçük olacağı her seferinde değişebilir. Ana başlık her zaman büyük olmak zorunda değil.
+- **Renkler her seferinde farklı:** Sadece beyaz-altın değil, her renk kullanılabilir (mavi, kırmızı, yeşil, sarı, turuncu, mor, turkuaz...). Art arda kapaklar renk ve punto düzeni olarak birbirine benzememeli.
+- Yeni kapak hazırlanmadan önce aşağıdaki kayıttaki son kapaklara bakılır ve farklı bir kombinasyon seçilir. Yazı her zaman okunaklı olmalı (arka planla yeterli kontrast).
+
+### Kapak kaydı (en yeni en üstte)
+| Tarih | Konu | Büyük parça / renk | Küçük parça / renk |
+|---|---|---|---|
+| 2026-12-09 | Penis əyriliyi nədir? | "Penis əyriliyi", beyaz | "nədir?", altın |
 - Yazı Instagram ızgarasında (4:5) kesilmeyecek alanda durur. Videonun kendi altyazısı kapakta görünmez.
 
 ## Video kapanışı

@@ -12,7 +12,7 @@ Bütün video, kapak ve gönderilerde bu kurallar uygulanır.
 ## Kapak fotoğrafı
 - **Kapak yazılarının tamamı BÜYÜK HARFLE** yazılır (ana başlık ve soru, puntodan bağımsız). Azerbaycan dilinde i → İ (örn. PENİS ƏYRİLİYİ, NƏDİR?).
 - Sadece konu başlığı yazılır. Alt başlık ya da etiket yazılmaz ("UROLOGİYA · ANDROLOGİYA" gibi).
-- **Grup 2 kapaklarında:** sol üstte (logo yerinde) koyu yarı saydam kutu içinde isim ve unvan: "Uzm. Dr. Vüsal Səfər" / "Uroloq-Androloq/Cinsəl Terapist" (turkuaz dikey çizgiyle). Grup 1 kapaklarında isim yazılmaz.
+- **Grup 2 kapaklarında:** en üst solda (logo yerinde, üstten ~70 px) koyu yarı saydam kutu içinde isim ve unvan: "Uzm. Dr. Vüsal Səfər" / "Uroloq-Androloq/Cinsəl Terapist" (turkuaz dikey çizgiyle). Grup 1 kapaklarında isim yazılmaz.
 - Başlık iki parçalıdır: **ana konu** + **soru kısmı** (örn. "PENİS ƏYRİLİYİ" + "NƏDİR?"). İki parça **farklı punto** ile yazılır.
 - **Ana konu: renkli ve 3D.** Kalın harfler, koyu yan yüz (kabartma) ve gölge.
 - **Ana konunun perspektif yönü her seferinde farklı.** Seçenekler:

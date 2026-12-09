@@ -10,6 +10,7 @@ Bütün video, kapak ve gönderilerde bu kurallar uygulanır.
   2. Uzm. Dr. Vüsal Səfər
 
 ## Kapak fotoğrafı
+- **Kapak yazılarının tamamı BÜYÜK HARFLE** yazılır (ana başlık ve soru, puntodan bağımsız). Azerbaycan dilinde i → İ (örn. PENİS ƏYRİLİYİ, NƏDİR?).
 - Sadece konu başlığı yazılır. İsim, unvan, alt başlık ya da etiket yazılmaz ("UROLOGİYA · ANDROLOGİYA" gibi).
 - Başlık iki parçalıdır (ana kısım + soru kısmı) ve iki parça **farklı punto** ile yazılır.
 - **Her kapakta çeşitlilik zorunlu:** Hangi parçanın büyük, hangisinin küçük olacağı her seferinde değişebilir. Ana başlık her zaman büyük olmak zorunda değil.
@@ -19,7 +20,7 @@ Bütün video, kapak ve gönderilerde bu kurallar uygulanır.
 ### Kapak kaydı (en yeni en üstte)
 | Tarih | Konu | Büyük parça / renk | Küçük parça / renk |
 |---|---|---|---|
-| 2026-12-09 | Penis əyriliyi nədir? | "Penis əyriliyi", beyaz | "nədir?", altın |
+| 2026-12-09 | PENİS ƏYRİLİYİ NƏDİR? | "PENİS ƏYRİLİYİ", beyaz | "NƏDİR?", altın |
 - Yazı Instagram ızgarasında (4:5) kesilmeyecek alanda durur. Videonun kendi altyazısı kapakta görünmez.
 
 ## Video kapanışı

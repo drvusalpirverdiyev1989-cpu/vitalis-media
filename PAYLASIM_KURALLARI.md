@@ -57,3 +57,16 @@ Bütün video, kapak ve gönderilerde bu kurallar uygulanır.
 - Videolara konuyla ilgili görseller eklenir: animasyonlu infografikler ve ara görüntüler (stok video).
 - **Konu kadınlarla ilgiliyse (örn. qadınlarda sidik qaçırma) erkek resmi, ikonu ya da videosu kullanılmaz.**
 - Ameliyat görüntüsü yalnızca **konudaki ameliyatın kendisine** aitse kullanılır (örn. TOT konusunda sadece TOT ameliyatı görüntüsü). Başka bir ameliyatın görüntüsü (lazer endoskopik vb.) kullanılmaz. Uygun görüntü yoksa kullanıcıdan istenir.
+
+## Paylaşım zamanı (Grup 1 ve Grup 2 – her video için)
+- Kullanıcı "şimdi paylaş" demedikçe, her paylaşım o günün EN İYİ etkileşim saatine zamanlanır (izlenme, beğeni, keşfete düşme ihtimali en yüksek saat).
+- Saat seçimi verilerle yapılır: Metricool `getBestTimeToPostByNetwork` (Asia/Baku) + Windsor TikTok `audience_activity_hour` (hesabın kendi takipçi aktivitesi; saatler UTC, Bakü = UTC+4).
+- Takipçi aktivitesinin zirvesinden ~30–60 dk ÖNCE paylaş (ilk etkileşim zirvede toplansın). Tam saat (:00/:30) yerine biraz kaydırılmış dakika seç.
+- Mevcut veriye göre genel pencere: hafta içi akşam **19:45–21:00 (Bakü)**; ikinci seçenek 12:00–13:00. Gece 23:00–07:00 paylaşma.
+- Aynı videonun tüm platformları (IG, TikTok, FB) aynı saatte çıkar. TikTok Buffer/Metricool ile zamanlanır; IG ve FB (Windsor anında paylaşır) için oturum o saate kurulan hatırlatmayla uyanıp paylaşır.
+- Aynı gün iki grupta paylaşım varsa aralarında en az 1–2 saat bırak.
+
+### Paylaşım saati kaydı (en yeni en üstte)
+| Tarih | Video | Grup | Saat (Bakü) | Gerekçe |
+|---|---|---|---|---|
+| 2026-12-09 (Çar) | Sidik qaçırma – uroloq, yoxsa ginekoloq? | Grup 2 | 20:13 | TikTok takipçi aktivitesi zirvesi 20:00–22:00 Bakü (16–18 UTC); Metricool çarşamba akşam yüksek |

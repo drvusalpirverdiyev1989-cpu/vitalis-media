@@ -13,16 +13,22 @@ Bütün video, kapak ve gönderilerde bu kurallar uygulanır.
 - **Kapak yazılarının tamamı BÜYÜK HARFLE** yazılır (ana başlık ve soru, puntodan bağımsız). Azerbaycan dilinde i → İ (örn. PENİS ƏYRİLİYİ, NƏDİR?).
 - Sadece konu başlığı yazılır. İsim, unvan, alt başlık ya da etiket yazılmaz ("UROLOGİYA · ANDROLOGİYA" gibi).
 - Başlık iki parçalıdır: **ana konu** + **soru kısmı** (örn. "PENİS ƏYRİLİYİ" + "NƏDİR?"). İki parça **farklı punto** ile yazılır.
-- **Ana konu: renkli ve 3D.** Kalın harfler, koyu yan yüz (kabartma) ve gölge. Perspektifle önde başlar, sağa doğru küçülüp arkaya gider (ilk kelime önde, son kelime arkada).
+- **Ana konu: renkli ve 3D.** Kalın harfler, koyu yan yüz (kabartma) ve gölge.
+- **Ana konunun perspektif yönü her seferinde farklı.** Seçenekler:
+  - önden başlayıp arkaya gider (sola büyük, sağa küçük)
+  - arkadan başlayıp öne gelir (sola küçük, sağa büyük)
+  - ön-yukarıdan başlayıp arka-aşağıya gider
+  - ön-aşağıdan başlayıp arka-yukarıya gider
+  - ya da bunların tersi yönler. Art arda kapaklarda aynı yön kullanılmaz.
 - **Ana konunun rengi her seferinde farklı:** altın, mavi, kırmızı, yeşil, turuncu, mor, turkuaz... Art arda kapaklarda aynı renk kullanılmaz. Yan yüz, ana rengin koyu tonudur.
-- **Soru kısmı her zaman BEYAZ.** Düz 3D: hafif kabartma ve gölge var, perspektif yok, öne ya da arkaya gitmez. Ana konunun altında ortalanır.
-- Yeni kapak hazırlanmadan önce aşağıdaki kayda bakılır ve ana konu için farklı bir renk seçilir. Yazı her zaman okunaklı olmalı (arka planla yeterli kontrast).
+- **Soru kısmı her zaman BEYAZ** ve ana konunun altında durur. Stili her seferinde değişebilir: kalın 3D, ince düz yazı, orta kalınlık vb. 3D olmak zorunda değil. Perspektif yok.
+- Yeni kapak hazırlanmadan önce aşağıdaki kayda bakılır; ana konu için farklı bir renk ve farklı bir yön, soru kısmı için farklı bir stil seçilir. Yazı her zaman okunaklı olmalı (arka planla yeterli kontrast).
 - Yazı Instagram ızgarasında (4:5) kesilmeyecek alanda durur. Videonun kendi altyazısı kapakta görünmez.
 
 ### Kapak kaydı (en yeni en üstte)
-| Tarih | Konu | Ana konu rengi (3D) | Soru kısmı |
+| Tarih | Konu | Ana konu rengi / yönü (3D) | Soru kısmı (beyaz) stili |
 |---|---|---|---|
-| 2026-12-09 | PENİS ƏYRİLİYİ NƏDİR? | altın #E8C36A, arkaya giden perspektif | "NƏDİR?", beyaz düz 3D |
+| 2026-12-09 | PENİS ƏYRİLİYİ NƏDİR? | altın #E8C36A / önden arkaya (sol büyük → sağ küçük) | "NƏDİR?", kalın düz 3D |
 
 ## Video kapanışı
 - Vitalis logosunun altında: "Qəbul üçün WhatsApp" ve **055 541 30 10**, altın çerçeve içinde.

@@ -28,6 +28,7 @@ Bütün video, kapak ve gönderilerde bu kurallar uygulanır.
 ### Kapak kaydı (en yeni en üstte)
 | Tarih | Konu | Ana konu rengi / yönü (3D) | Soru kısmı (beyaz) stili |
 |---|---|---|---|
+| 2026-12-09 | SİDİK QAÇIRMA / UROLOQ, YOXSA GİNEKOLOQ? | turkuaz #28E1D2 / arkadan öne (sol küçük → sağ büyük) | ince (Light) düz, 3D değil |
 | 2026-12-09 | PENİS ƏYRİLİYİ NƏDİR? | altın #E8C36A / önden arkaya (sol büyük → sağ küçük) | "NƏDİR?", kalın düz 3D |
 
 ## Video kapanışı
@@ -41,6 +42,17 @@ Bütün video, kapak ve gönderilerde bu kurallar uygulanır.
 - Video, orijinal dosyadan (Google Drive bağlantısı) işlenir. Sohbete yüklenen sıkıştırılmış kopya kullanılmaz.
 - Çıkış: 1080×1920, 30 fps, SDR (bt709), yüksek bit hızı; ses -14 LUFS.
 
-## Hesaplar
-- Grup 1 / Vitalis: Instagram ve TikTok uzm.dr.vusal_sefer, Facebook Vitalis Merkez
-- Grup 2: TikTok uzm.dr.vusal.sefer (Buffer üzerinden)
+## Hesaplar ve grup seçimi
+- **Grup kullanıcıya sorulmaz; konuya göre otomatik seçilir.**
+- **Grup 1 / Vitalis (andrologiya, cinsi sağlamlıq):** penis əyriliyi, ereksiya, erkən boşalma, kişi sonsuzluğu, varikosel, cinsi terapiya vb.
+  - Hesaplar: Instagram ve TikTok uzm.dr.vusal_sefer, Facebook Vitalis Merkez
+  - Vitalis logosu ve Vitalis kapanış ekranı kullanılır.
+- **Grup 2 (urologiya):** sidik qaçırma, prostat, böyrək daşı, sidik yolları, TOT, URS vb.
+  - Hesaplar: Instagram uzm.dr.vusal.sefer, TikTok uzm.dr.vusal.sefer (Buffer), Facebook "Uzman Uroloq-Androloq" sayfası
+  - **Vitalis yok:** logo, "Vitalis", "Andrologiya və Cinsi Sağlamlıq Mərkəzi" yazılmaz.
+  - Kapanış: isim (Uzm. Dr. Vüsal Səfər), unvan ve WhatsApp numarası.
+
+## Görsel içerik
+- Videolara konuyla ilgili görseller eklenir: animasyonlu infografikler ve ara görüntüler (stok video).
+- **Konu kadınlarla ilgiliyse (örn. qadınlarda sidik qaçırma) erkek resmi, ikonu ya da videosu kullanılmaz.**
+- Ameliyat görüntüsü yalnızca **konudaki ameliyatın kendisine** aitse kullanılır (örn. TOT konusunda sadece TOT ameliyatı görüntüsü). Başka bir ameliyatın görüntüsü (lazer endoskopik vb.) kullanılmaz. Uygun görüntü yoksa kullanıcıdan istenir.
